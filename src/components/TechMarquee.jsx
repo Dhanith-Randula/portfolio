@@ -1,7 +1,7 @@
 import { techStack } from "../data";
 
 export default function TechMarquee() {
-  // Duplicate the list so the loop is seamless (translates -50%).
+  
   const loop = [...techStack, ...techStack];
   return (
     <div
