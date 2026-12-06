@@ -131,18 +131,18 @@ export default function Hero() {
         <canvas
           ref={canvasRef}
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 h-full w-full opacity-75"
+          className="pointer-events-none absolute inset-0 h-full w-full opacity-60"
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-ink/50"
+          className="pointer-events-none absolute inset-0 bg-ink/75 backdrop-blur-sm"
         />
 
         <div className="relative z-10 mx-auto flex max-w-3xl flex-col items-center">
-          <p className="text-lg text-muted">Hi, I'm {profile.name}</p>
-          <h1 className="mt-3 text-5xl font-semibold tracking-tight text-white sm:text-7xl">
-            {profile.role}
+          <h1 className="text-5xl font-semibold tracking-tight text-white sm:text-7xl">
+            {profile.name}
           </h1>
+          <p className="mt-3 text-lg text-muted">{profile.role}</p>
           <p className="mt-6 max-w-xl text-balance text-muted">{profile.tagline}</p>
           <div className="mt-8">
             <Socials />

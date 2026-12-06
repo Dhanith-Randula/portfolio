@@ -13,7 +13,7 @@ export const profile = {
   name: "Dhanith Randula",
   role: "Software Engineer",
   tagline:
-    "I'm a Computer Engineering graduate with hands-on software development experience across mobile and web platforms, including a 6-month internship building production applications with Flutter, React, Node.js, and PHP. Skilled in full-stack development, database design, and Git-based collaborative workflows. Proven ability to deliver functional, well-tested software in team environments, with strong fundamentals in JWT-based security, REST APIs, and CI/CD pipelines. Seeking a Software Engineer role to apply strong problem-solving skills and contribute to scalable, high-impact projects.  ",
+    "Flutter & React Developer building web and mobile applications. Computer Engineering graduate from the University of Ruhuna, with 6 months of professional software development experience at eSupport Technologies.",
   location: "Polonnaruwa , Sri Lanka",
   email: "danithrandula@gmail.com",
   whatsapp: "+94 716669901",
@@ -28,7 +28,6 @@ export const techStack = [
   { name: "Node.js", Icon: SiNodedotjs },
   { name: "Flutter", Icon: SiFlutter },
   { name: "PHP", Icon: SiPhp },
-  { name: "Laravel", Icon: SiLaravel },
   { name: "JavaScript", Icon: SiJavascript },
   { name: "HTML5", Icon: SiHtml5 },
   { name: "CSS3", Icon: SiCss },
@@ -37,8 +36,6 @@ export const techStack = [
   { name: "Figma", Icon: SiFigma },
   { name: "Docker", Icon: SiDocker },
   { name: "AWS", Icon: FaAws },
-
-
 ];
 
 export const services = [
@@ -218,7 +215,7 @@ export const careerTimeline = [
     role: "G.C.E. Advanced Level — Physical Science",
     organization: "Royal Central College, Polonnaruwa",
     highlights: [
-      "Combined Mathematics: A | Chemistry: A | Physics: B (Z-Score: 1.4729)",
+      "Combined Mathematics: A | Chemistry: A | Physics: B",
     ],
   },
   {
