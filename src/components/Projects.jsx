@@ -202,7 +202,7 @@ export default function Projects() {
                   <img
                     src={images[currentImage]}
                     alt={`${selectedProject.title} screenshot ${currentImage + 1}`}
-                    className="max-h-[55vh] w-full object-contain"
+                    className="h-72 w-full object-contain sm:h-96"
                   />
 
                   {images.length > 1 && (
@@ -252,10 +252,21 @@ export default function Projects() {
               )}
 
               <div className="space-y-4 px-6 py-5">
-                {selectedProject.description && (
-                  <p className="text-sm leading-relaxed text-muted">
-                    {selectedProject.description}
-                  </p>
+                {Array.isArray(selectedProject.description) ? (
+                  <ul className="space-y-2 text-sm leading-relaxed text-muted">
+                    {selectedProject.description.map((point) => (
+                      <li key={point} className="flex gap-2">
+                        <span aria-hidden>•</span>
+                        {point}
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  selectedProject.description && (
+                    <p className="text-sm leading-relaxed text-muted">
+                      {selectedProject.description}
+                    </p>
+                  )
                 )}
 
                 {selectedProject.technologies?.length > 0 && (

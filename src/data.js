@@ -67,8 +67,12 @@ export const projects = [
   {
   title: "Tuition Class and Student Management System",
   status: "Final Year Undergraduate Group Project, 2025",
-  description:
-    "A web-based tuition class and student management platform built with a microservices architecture, featuring React.js frontend, PHP & MySQL REST APIs, JWT-based RBAC security, and containerized CI/CD deployment with Docker, Jenkins, and AWS.",
+  description:[
+  "Contributed to a web based tuition and student management platform built using a microservices based architecture.",
+  "Developed frontend functionality and worked with REST API based communication between frontend components and backend services.",
+  "Contributed to containerization and deployment workflows using Docker, Jenkins CI/CD, and AWS.",
+  "Incorporated security mechanisms including JWT-based role-based access control (RBAC), input validation, and password hashing."
+],
   images: [
     "/Tuition/T1.jpg",
     "/Tuition/T2.jpg",
@@ -80,6 +84,7 @@ export const projects = [
   ],
   technologies: ["React.js", "PHP", "MySQL", "REST APIs", "Docker", "Jenkins", "AWS"],
   highlights: [
+    "A web-based tuition class and student management platform built with a microservices architecture, featuring React.js frontend, PHP & MySQL REST APIs, JWT-based RBAC security, and containerized CI/CD deployment with Docker, Jenkins, and AWS.",
     
   ],
   github: "https://gitlab.com/bawantha395/tcmslk-cicd-project",
@@ -88,14 +93,28 @@ export const projects = [
 {
   title: "Down South Tourist Medical Health Project (Mobile & Web) ",
   status: "Third Year Undergraduate Group Project, 2023-2024",
-  description:
-    "A Flutter healthcare app that connects patients with medical centers and specialist doctors across Southern Sri Lanka. Patients can locate nearby clinics on Google Maps, book and track appointments, reach emergency contacts in one tap, and manage their profile through secure authentication.",
-  images: [
-    
+  description:[
+  "Developed the Flutter mobile application frontend, implementing user interfaces and core mobile app features.",
+  "Integrated backend REST APIs to connect the mobile application with server-side services and retrieve and submit application data.",
+  "Implemented API integration for features such as user authentication, medical center information, doctor details, and appointment management.",
+  "Collaborated with team members to integrate the mobile application with backend services and support end-to-end functionality."
+],
+    images: [
+    "/downsouth/D1.png",
+    "/downsouth/D2.png",
+    "/downsouth/D3.png",
+    "/downsouth/D4.png",
+    "/downsouth/D5.png",
+    "/downsouth/D6.png",
+    "/downsouth/D7.png",
+    "/downsouth/D8.png",
+    "/downsouth/D9.png",
+   
     
   ],
   technologies: ["Flutter", "Dart", "React", "Node.js", "Express.js", "MongoDB", "Google Maps"],
   highlights: [
+    "A Flutter healthcare app that connects patients with medical centers and specialist doctors across Southern Sri Lanka. Patients can locate nearby clinics on Google Maps, book and track appointments, reach emergency contacts in one tap, and manage their profile through secure authentication.",
    
   ],
   github: "https://github.com/Dhanith-Randula/DownSouth-Medical-Center-Mobile-App.git",
@@ -104,15 +123,23 @@ export const projects = [
 {
   title: "Store Locator Mobile App ",
   status: "Third Year Undergraduate Group Project, 2023",
-  description:
-    "A full-stack mobile app that helps customers find nearby stores selling the item they need. Customers search for products and see matching shops on Google Maps, while shop owners register their stores and manage their inventory. Built with Flutter, Node.js/Express, and MongoDB, with JWT-based authentication.",
+  description:[
+  "Developed the Flutter mobile frontend for a store locator application as part of a collaborative group project.",
+  "Built mobile UI screens for customer authentication, registration, product search, and shop related workflows.",
+  "Integrated frontend screens with backend REST APIs to support application data exchange.",
+  "Worked on map based store discovery interfaces to help users identify store locations.",
+  "Collaborated with team members to connect frontend components with backend services and deliver an integrated mobile application."
+],
   images: [
-    
+    "/store locator/S1.png",
+    "/store locator/S2.png",
+    "/store locator/S3.png",
     
   ],
   technologies: ["Flutter", "Dart", "React", "Node.js", "Express.js", "MongoDB", "Google Maps"],
   highlights: [
-  
+    
+    "A full-stack mobile app that helps customers find nearby stores selling the item they need. Customers search for products and see matching shops on Google Maps, while shop owners register their stores and manage their inventory. Built with Flutter, Node.js/Express, and MongoDB, with JWT-based authentication.",
   ],
   github: "https://github.com/Dhanith-Randula/Store-Locator-Mobile-App.git",
   live: "#",
@@ -120,16 +147,21 @@ export const projects = [
 {
   title: "Website for Introducing New Products ",
   status: "Second Year Undergraduate Project, 2023",
-  description:
-    "A full-stack web application for discovering, showcasing, and managing newly introduced products. Visitors get a responsive portal with a dynamic landing page, a product catalog with image galleries and pricing, category filtering, and real-time search. Administrators get a dashboard for creating, updating, and deleting products.",
-  images: [
-    "/Introducing/I1.jpg",
-    "/Introducing/I2.jpg",
-    
-  ],
-  technologies: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "Git", "GitHub"],
-  highlights: [
-  // "A full-stack MERN web platform for showcasing and managing newly launched products. It features categorized browsing, real-time search, an admin dashboard with multi-image uploads, user authentication, and an EmailJS-powered contact form, all in a responsive UI."
+  description:[
+  "Developed a web-based application for presenting and managing product-related information using a separated frontend and backend architecture.",
+  "Built the user interface with HTML, CSS, and JavaScript to support content browsing and a responsive user experience.",
+  "Used Node.js and Express.js for server-side request handling and backend functionality.",
+  "Implemented content-management functionality for administrators to add and manage product information.",
+  "Used Git and GitHub for source-code version control and project management."
+],
+images: [
+  "/Introducing/I1.jpg",
+  "/Introducing/I2.jpg",
+  
+],
+technologies: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "Git", "GitHub"],
+highlights: [
+  "A full-stack web application for discovering, showcasing, and managing newly introduced products. Visitors get a responsive portal with a dynamic landing page, a product catalog with image galleries and pricing, category filtering, and real-time search. Administrators get a dashboard for creating, updating, and deleting products.",
   ],
   github: "https://github.com/Dhanith-Randula/Introduction-New-Product-Web-Project.git",
   live: "#",
@@ -137,8 +169,10 @@ export const projects = [
 {
   title: "Student Management System",
   status: "First Year Undergraduate Project, 2023",
-  description:
-    "A desktop GUI application that streamlines the management of student records. It replaces manual record keeping with a simple interface where users can create, view, update, and delete student information quickly and consistently.",
+  description:[
+
+    "A Windows desktop application for managing student records, built with C# and WPF. It supports full CRUD operations (add, view, update, delete) through a clean graphical interface."
+  ],
   images: [
     "/Student Management/I1.jpg",
     "/Student Management/I2.jpg",
@@ -146,7 +180,7 @@ export const projects = [
   ],
   technologies: ["C#", "WPF", "XAML", ".NET", "GitHub"],
   highlights: [
-    // "A Windows desktop application for managing student records, built with C# and WPF. It supports full CRUD operations (add, view, update, delete) through a clean graphical interface."
+    "A desktop GUI application that streamlines the management of student records. It replaces manual record keeping with a simple interface where users can create, view, update, and delete student information quickly and consistently.",
   ],
   github: "https://github.com/Dhanith-Randula/Student-Management-GUI-Application.git",
   live: "#",
@@ -154,8 +188,10 @@ export const projects = [
 {
   title: "Mobile Phone Price Prediction Using Machine Learning",
   status: "Third Year Undergraduate Project",
-  description:
+  description:[
+
     "An end-to-end machine learning project that predicts smartphone prices from hardware specifications. Built with Python and Scikit-learn on a dataset of 1,256 phones, it uses a Random Forest Regressor tuned with GridSearchCV and exports the trained model for deployment.",
+  ],
   images: [
     "/Mobile/P1.jpg",
     "/Mobile/P2.jpg",
@@ -165,7 +201,7 @@ export const projects = [
   ],
   technologies: ["Python", "Pandas", "NumPy", "Scikit-learn", "Random Forest Regression", "GridSearchCV", "Pickle", "Jupyter Notebook"],
   highlights: [
-    // "A Windows desktop application for managing student records, built with C# and WPF. It supports full CRUD operations (add, view, update, delete) through a clean graphical interface."
+    "An end-to-end machine learning project that predicts smartphone prices from hardware specifications. Built with Python and Scikit-learn on a dataset of 1,256 phones, it uses a Random Forest Regressor tuned with GridSearchCV and exports the trained model for deployment.",
   ],
   github: "https://github.com/Dhanith-Randula/Mobile-Phone-Price-Prediction-ML-Project.git",
   live: "#",
@@ -173,8 +209,10 @@ export const projects = [
 {
   title: "High-Performance Password Cracker",
   status: "Final Year Undergraduate Project",
-  description:
+  description:[
+
     "A high-performance computing project that benchmarks brute-force SHA-256 password recovery across four implementations: Serial, OpenMP, CUDA, and a Hybrid CPU+GPU version. The GPU-accelerated version achieved up to 1000x speedup over the serial baseline.",
+  ],
   images: [
     "/HPC/H1.jpg",
     "/HPC/H2.jpg",
@@ -183,7 +221,7 @@ export const projects = [
   ],
   technologies: ["C", "CUDA C", "OpenMP", "OpenSSL (SHA-256 hashing)", "NVIDIA CUDA Toolkit", "developed on Windows via WSL"],
   highlights: [
-    // "A Windows desktop application for managing student records, built with C# and WPF. It supports full CRUD operations (add, view, update, delete) through a clean graphical interface."
+    "A high-performance computing project that benchmarks brute-force SHA-256 password recovery across four implementations: Serial, OpenMP, CUDA, and a Hybrid CPU+GPU version. The GPU-accelerated version achieved up to 1000x speedup over the serial baselineace."
   ],
   github: "https://github.com/Dhanith-Randula/High-Preformance-Computing.git",
   live: "#",
@@ -192,16 +230,22 @@ export const projects = [
   title: "Face Recognition Attendance System",
   status: "Third Year Undergraduate Project",
   description:
-    "A real-time face recognition attendance system built with OpenCV and a custom CNN (TensorFlow/Keras). It detects faces live, classifies them against registered users, logs attendance to CSV with a timestamp, and confirms each entry with voice feedback.",
-  images: [
-    "/AI/A1.jpg",
-    "/AI/A2.jpg",
-    "/AI/A3.jpg",
-    
-  ],
-  technologies: ["Python", "OpenCV", "TensorFlow/Keras (CNN)", "Scikit-learn", "NumPy"],
-  highlights: [
-    // "A Windows desktop application for managing student records, built with C# and WPF. It supports full CRUD operations (add, view, update, delete) through a clean graphical interface."
+  [
+  "Developed a real-time face recognition attendance system using Python, OpenCV, and a Convolutional Neural Network (CNN).",
+  "Implemented webcam-based face detection using Haar Cascade and facial image preprocessing for model training and recognition.",
+  "Built a face registration and model-training workflow to classify registered individuals using TensorFlow/Keras.",
+  "Automated attendance recording with date and timestamp information in CSV files, with voice confirmation using Windows SAPI.",
+  "Implemented model evaluation metrics, including accuracy, precision, recall, and F1 score, to assess recognition performance."
+],
+images: [
+  "/AI/A1.jpg",
+  "/AI/A2.jpg",
+  "/AI/A3.jpg",
+  
+],
+technologies: ["Python", "OpenCV", "TensorFlow/Keras (CNN)", "Scikit-learn", "NumPy"],
+highlights: [
+    "A real-time face recognition attendance system built with OpenCV and a custom CNN (TensorFlow/Keras). It detects faces live, classifies them against registered users, logs attendance to CSV with a timestamp, and confirms each entry with voice feedbacace."
   ],
   github: "https://github.com/Dhanith-Randula/Face-Recognition-AI-Project.git",
   live: "#",
